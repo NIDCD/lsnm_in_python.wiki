@@ -5,6 +5,7 @@
 
 **Getting Started**
 * [[Downloading]]
+* [[Data Structures]]
 
 
 **Extras**
