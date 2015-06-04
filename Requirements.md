@@ -7,7 +7,8 @@ have the following installed on your local machine or server:
    * Python modules matplotlib, re, random, math, numpy, sys, and
      PyQt4, pandas, among other scientific computation modules. My
      advice is to download Anaconda Python, freely available
-     from continuum.io, which contains Python 2.7 and a full set
+     at http://continuum.io/downloads, which contains Python 2.7 
+     and a full set
      of modules commonly used in scientific computation.
    * The Virtual Brain Python modules, located at the TVB github
      repository at https://github.com/the-virtual-brain. You will
