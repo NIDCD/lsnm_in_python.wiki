@@ -10,8 +10,8 @@ Each entry in the **modules** dictionary is a python list of lists containing nu
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Number of columns | Number of rows | Activation rule | equation parameters | content of units |
 
-The content of each unit is a python list containing the neural activity of the given unit at the current timestep, the sum of the inhibitory inputs to the given units, the sum of the excitatory inputs to the given unit, and the outgoing connections (itself a python list) to other units in the network:
+The content of each unit is a python list containing the neural activity of the given unit at the current timestep, the sum of the inhibitory inputs to the given units, the sum of all inputs to the given unit, the sum of the excitatory inputs to the given unit, and the outgoing connections (itself a python list) to other units in the network:
 
 | index 0 | index 1 | index 2 | index 3 | index 4 |
 | ------- | ------- | ------- | --------| ------- |
-| Neural activity | Sum of inhibitory inputs | Sum of excitatory inputs | Outgoing connections |
+| Neural activity | Sum of all inputs | Sum of inhibitory inputs | Sum of excitatory inputs | Outgoing connections |
