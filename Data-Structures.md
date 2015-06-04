@@ -2,4 +2,4 @@ The LSNM simulator is contained in the python script **sim.py**. The data struct
 
 | Key  |  | Index 0 | Index 1 | index 2 | index 3-7 | index 8 |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Module name  | X dimension | Y dimension | module type | equation parameters | value of units |
+| Module name  | X dimension | Y dimension | module type | equation parameters | content of units |
