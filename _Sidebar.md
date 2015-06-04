@@ -5,9 +5,6 @@
 
 **Getting Started**
 * [[Downloading]]
-* [[Building]]
-* [[Setting up]]
-* [[Directory structure]]
 
 **Essentials**
 * [[Basic commands]]
