@@ -4,18 +4,18 @@ Below you will find a set of **Git** commands that are relevant to maintaining t
 
 The following command downloads a copy of the LSNM repository to your local system (a.k.a "cloning a repository"):
 
-    $ git clone https://github.com/NIDCD/lsnm.git
+    $ git clone https://github.com/NIDCD/lsnm_in_python.git
 
 Please note that the previous command will create a directory called "lsnm" in your current directory so any other directory previously named "lsnm" and located in the same directory might (will) be overwritten!
 
 ### How to retrieve new work done by other people from the repository:
 
-    $ cd lsnm
+    $ cd lsnm_in_python
     $ git fetch origin
 
 where _origin_ has been defined as:
 
-    $ git remote add origin git@github.com:NIDCD/lsnm.git
+    $ git remote add origin git@github.com:NIDCD/lsnm_in_python.git
 
 ### How to show a list of remotes:
 
