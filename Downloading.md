@@ -4,7 +4,7 @@ The **lsnm_in_python** central repository is located at GitHub (https://github.c
 
 The **lsnm_in_python** can be **downloaded** by navigating to <https://github.com/NIDCD/lsnm_in_python> on an internet browser and clicking on the button **Download ZIP** on the right sidebar
 
-Please note that downloading the ZIP file will result in an isolated copy of the software and thus any changes made to it cannot be incorporated into the repository. Alternatively, cloning the repository (as shown below) will result in a branch of the repository and you will be able to (1) "pull" changes made by others to the repository, and  (2) "push" changes back to the repository.
+Please note that downloading the ZIP file will result in having an isolated copy of the software and thus any changes made to it cannot be incorporated back into the repository. Alternatively, cloning the repository (as shown below) will result in a branch of the repository and you will be able to (1) "pull" changes made by others to the repository, and  (2) "push" changes back to the repository.
 
 ### Cloning **lsnm_in_python**
 
