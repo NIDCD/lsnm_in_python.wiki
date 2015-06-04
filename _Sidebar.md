@@ -10,5 +10,3 @@
 **Extras**
 * [[Useful Unix commands]]
 * [[Useful Git commands]]
-* [[Netgen source code files]]
-* [[Sim source code files]]
