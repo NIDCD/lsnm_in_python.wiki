@@ -8,4 +8,4 @@ Each entry in the **modules** dictionary is a python list of lists containing di
 
 | Index 0 | Index 1 | index 2 | index 3-7 | index 8 |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| X dimension | Y dimension | module type | equation parameters | content of units |
+| Number of columns | Number of rows | module type | equation parameters | content of units |
