@@ -1,5 +1,3 @@
-### Locating Modules
-
 The following was taken from the online tutorial: http://www.tutorialspoint.com/python/python_modules.htm
 
 When you import a module, the Python interpreter searches for the module in the following sequences −
