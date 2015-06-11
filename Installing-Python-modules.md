@@ -14,8 +14,6 @@ If all else fails, Python checks:
 
 The module search path is stored in the system module sys as the sys.path variable. The sys.path variable contains the current directory, PYTHONPATH, and the installation-dependent default.
 
-The PYTHONPATH is an environment variable, consisting of a list of directories. The syntax of PYTHONPATH is the same as that of the shell variable PATH.
-
-How to define a PYTHONPATH in a UNIX system:
+The PYTHONPATH is an environment variable, consisting of a list of directories. The syntax of PYTHONPATH is the same as that of the shell variable PATH:
 
 set PYTHONPATH=/usr/local/lib/python
