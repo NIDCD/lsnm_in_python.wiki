@@ -11,3 +11,4 @@
 **Extras**
 * [[Useful Unix commands]]
 * [[Useful Git commands]]
+* [[Installing Python modules]]
