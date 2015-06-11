@@ -1,4 +1,4 @@
-Locating Modules
+### Locating Modules
 
 The following was taken from the online tutorial: http://www.tutorialspoint.com/python/python_modules.htm
 
@@ -19,6 +19,7 @@ The PYTHONPATH is an environment variable, consisting of a list of directories. 
 Here is a typical PYTHONPATH from a Windows system:
 
 set PYTHONPATH=c:\python20\lib;
+
 And here is a typical PYTHONPATH from a UNIX system:
 
 set PYTHONPATH=/usr/local/lib/python
