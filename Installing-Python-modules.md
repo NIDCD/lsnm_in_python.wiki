@@ -1,4 +1,4 @@
-The following was taken from the online tutorial: http://www.tutorialspoint.com/python/python_modules.htm
+_The following was taken from the online tutorial: http://www.tutorialspoint.com/python/python_modules.htm_
 
 When you import a module, the Python interpreter searches for the module in the following sequences −
 
@@ -8,7 +8,7 @@ If the module isn't found, Python then searches:
 
 **(b)** each directory in the shell variable PYTHONPATH.
 
-If all else fails, Python checks 
+If all else fails, Python checks: 
 
 **(c)** the default path. On UNIX, this default path is normally /usr/local/lib/python/.
 
@@ -16,10 +16,6 @@ The module search path is stored in the system module sys as the sys.path variab
 
 The PYTHONPATH is an environment variable, consisting of a list of directories. The syntax of PYTHONPATH is the same as that of the shell variable PATH.
 
-Here is a typical PYTHONPATH from a Windows system:
-
-set PYTHONPATH=c:\python20\lib;
-
-And here is a typical PYTHONPATH from a UNIX system:
+How to define a PYTHONPATH in a UNIX system:
 
 set PYTHONPATH=/usr/local/lib/python
