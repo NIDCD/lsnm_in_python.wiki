@@ -30,7 +30,9 @@ have the following installed on your local machine or server:
 a unix terminal:
 
 `git clone https://github.com/the-virtual-brain/tvb-data`
+
 `git clone https://github.com/the-virtual-brain/tvb-geodesic`
+
 `git clone https://github.com/the-virtual-brain/tvb-library`
 
 2) install the tvb toolboxes one by one by going into each individual directory (tvb-data, tvb-geodesic, tvb-library) by typing the following:
