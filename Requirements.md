@@ -26,25 +26,21 @@ have the following installed on your local machine or server:
 
 **How to install The Virtual Brain Toolbox**
 
-     I tested the update by downloading tvb-library from the github repository onto Helix and installed it from scratch. I then imported "tv.simulator.lab" on a python terminal and it worked just fine.
-
-This is what I did in detail:
-
-1) Cloned the required tvb code (along with data and surface simulations source code). I typed the following from 
+1) Clone the required tvb code (along with data and surface simulations source code). I typed the following from 
 a unix terminal:
 
-git clone https://github.com/the-virtual-brain/tvb-data
-git clone https://github.com/the-virtual-brain/tvb-geodesic
-git clone https://github.com/the-virtual-brain/tvb-library
+`git clone https://github.com/the-virtual-brain/tvb-data`
+`git clone https://github.com/the-virtual-brain/tvb-geodesic`
+`git clone https://github.com/the-virtual-brain/tvb-library`
 
-2) installed the tvb toolboxes one by one by going into each individual directory (tvb-data, tvb-geodesic, tvb-library) by typing the following:
+2) install the tvb toolboxes one by one by going into each individual directory (tvb-data, tvb-geodesic, tvb-library) by typing the following:
 
-python setup.py install --user
+`python setup.py install --user`
 
-3) started a python session (make sure you use Python 2.7.x) and tried importing tvb most commonly used toolboxes by typing the following:
+3) start a python session (make sure you use Python 2.7.x) and tried importing tvb most commonly used toolboxes by typing the following:
 
-from tvb.simulator.lab import *
+`from tvb.simulator.lab import *`
 
 Please note that there will be only one resulting ERROR. Something having to do with the Mayavi toolbox. Don't worry about that because you can use TVB without using any of the Mayavi tools (for plotting 3D surfaces). Maya does come with the Anaconda Python release but it is not automatically installed when you install Anaconda. If you are interested in installing Mayavi (useful for surface visualization), you have to install that separately by typing the following on a unix terminal:
 
-conda install mayavi
+`conda install mayavi`
