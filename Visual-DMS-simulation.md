@@ -2,7 +2,7 @@ The following tutorial will show you how to install LSNM and perform a visual De
 
 [[Images/DMS_task.png]]
 
-Because the input module to our visual neural network (**LGN**) is composed of 81 units in the form of a 9x9 matrix, we need to organize our visual inputs in a 9x9 grid. We will initialize the units of our grid to zero and, in order to turn on selected units within the grid, we will assigning values of 0.92 to those units. For this tutorial, we will make use of input files representing two-dimensional object shapes, all of them arranged in 9x9 grids and located in the directory **visual_model**:
+Because the input module to our visual neural network (**LGN**) is composed of 81 units in the form of a 9x9 matrix, we need to organize our visual inputs in a 9x9 grid. We will initialize the units of our grid to zero and, in order to turn on selected units within the grid, we will assigning values of 0.92 to those units. For this tutorial, we will make use of input files representing two-dimensional object shapes, all of them arranged in 9x9 grids and located in the script **visual_model/script.txt**:
 
 
 In this tutorial, we will simulate one single trial. 
