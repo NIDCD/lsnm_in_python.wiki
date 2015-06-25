@@ -7,7 +7,6 @@
 * [[Downloading]]
 * [[Data Structures]]
 
-
 **Extras**
 * [[Useful Unix commands]]
 * [[Useful Git commands]]
