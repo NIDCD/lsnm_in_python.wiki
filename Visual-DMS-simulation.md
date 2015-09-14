@@ -32,7 +32,7 @@ NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
 ### 2. Now execute the simulator:
 
-        $ cd simulator
+        $ cd simulation
         $ python2.7 sim.py
 
 A GUI window will be displayed on the screen. Please select your model as **visual_model/model.txt**, your weights as **visual_model/weightslist.txt**, and your script as **visual_model/script_single_trial.txt**
