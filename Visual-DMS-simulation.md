@@ -45,6 +45,10 @@ NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
 A GUI window will be displayed on the screen. Please select your model as [visual_model/model.txt] (https://github.com/NIDCD/lsnm_in_python/blob/master/visual_model/model.txt), your weights as [visual_model/subject_11/weightslist.txt] (https://github.com/NIDCD/lsnm_in_python/blob/master/visual_model/subject_11/weightslist.txt), and your script as [visual_model/script_to_replicate_Horwitz_2005_Fig_3.py] (https://github.com/NIDCD/lsnm_in_python/blob/master/visual_model/script_to_replicate_Horwitz_2005_Fig_3.py)
 
-### 4. Plot your output:
+### 5. Plot your output:
 
         $ python2.7 ../../../plot_neural_visual.py &
+
+After which you should be able to see the following plot:
+
+[[Images/visual_DMS_neural_activity.png]]
