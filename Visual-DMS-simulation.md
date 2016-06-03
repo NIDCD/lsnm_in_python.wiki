@@ -2,7 +2,7 @@ The following tutorial will show you how to install LSNM and perform a visual De
 
 [[Images/DMS_task.png]]
 
-Because the input module to our visual neural network (**LGN**) is composed of 81 units in the form of a 9x9 matrix, we need to organize our visual inputs in a 9x9 grid. We will initialize the units of our grid to zero and, in order to turn on selected units within the grid, we will assigning values of 0.92 to those units. For this tutorial, we will make use of inputs representing two-dimensional object shapes, all of them arranged in 9x9 grids and located in the script [visual_model/script_to_replicate_Horwitz_2005_Fig_3.py] (https://github.com/NIDCD/lsnm_in_python/visual_model/script_to_replicate_Horwitz_2005_Fig_3.py) (This script replicates Figure 3 of [Horwitz et al, 2005] (http://www.ncbi.nlm.nih.gov/pubmed/16087450)).
+Because the input module to our visual neural network (**LGN**) is composed of 81 units in the form of a 9x9 matrix, we need to organize our visual inputs in a 9x9 grid. We will initialize the units of our grid to zero and, in order to turn on selected units within the grid, we will assigning values of 0.92 to those units. For this tutorial, we will make use of inputs representing two-dimensional object shapes, all of them arranged in 9x9 grids and located in the script [visual_model/script_to_replicate_Horwitz_2005_Fig_3.py] (https://github.com/NIDCD/blob/master/lsnm_in_python/visual_model/script_to_replicate_Horwitz_2005_Fig_3.py) (This script replicates Figure 3 of [Horwitz et al, 2005] (http://www.ncbi.nlm.nih.gov/pubmed/16087450)).
 
 
 In this tutorial, we will simulate one single trial. 
@@ -30,14 +30,22 @@ NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
         $ git clone https://github.com/NIDCD/lsnm_in_python.git
 
-### 2. Now execute the simulator:
+### 2. Move to a director that contains simulated subject input data:
 
-        $ cd simulation
-        $ python2.7 sim.py
+        $ cd lsnm_in_python/visual_model/subject_11
 
-A GUI window will be displayed on the screen. Please select your model as **visual_model/model.txt**, your weights as **visual_model/weightslist.txt**, and your script as **visual_model/script_to_replicate_Horwitz_2005_Fig_3.py**
+### 3. Make a directory called 'tutorial' and move to it
 
-### 3. Plot your output:
+        $ mkdir tutorial
+        $ cd tutorial
+
+### 4. Now execute the simulator:
+
+        $ python2.7 ../../../simulations/sim.py &
+
+A GUI window will be displayed on the screen. Please select your model as [visual_model/model.txt] (https://github.com/NIDCD/blob/master/lsnm_in_python/visual_model/model.txt), your weights as [visual_model/weightslist.txt] (https://github.com/NIDCD/blob/master/lsnm_in_python/visual_model/weightslist.txt), and your script as [visual_model/script_to_replicate_Horwitz_2005_Fig_3.py] (https://github.com/NIDCD/blob/master/lsnm_in_python/visual_model/script_to_replicate_Horwitz_2005_Fig_3.py)
+
+### 4. Plot your output:
 
         $ cd ../visualization
         $ python2.7 plotVisual.py
