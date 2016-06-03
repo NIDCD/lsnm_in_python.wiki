@@ -30,7 +30,7 @@ NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
         $ git clone https://github.com/NIDCD/lsnm_in_python.git
 
-### 2. Move to a director that contains simulated subject input data:
+### 2. Move to a directory that contains simulated subject input data:
 
         $ cd lsnm_in_python/visual_model/subject_11
 
