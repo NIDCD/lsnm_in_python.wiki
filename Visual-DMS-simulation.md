@@ -47,5 +47,4 @@ A GUI window will be displayed on the screen. Please select your model as [visua
 
 ### 4. Plot your output:
 
-        $ cd ../visualization
-        $ python2.7 plotVisual.py
+        $ python2.7 ../../../plot_neural_visual.py &
