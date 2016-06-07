@@ -23,8 +23,8 @@ To run Matlab remotely, you need to tunnel the X-windows connection through the 
 After pressing \<Enter\>, you will have to provide your Helix password, after which the Matlab window will be displayed on your local terminal.
 
 How to execute same command on a number of files using a unix (bash) script loop. Let's say we want to execute
-the command 'netgen' on all files in current directory with extension 'ws':
+the script 'netgen.py' on all files in current directory with extension 'ws':
 
     $ for file in *.ws; do
-    $     netgen $file
+    $     python netgen.py $file
     $ done
