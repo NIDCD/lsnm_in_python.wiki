@@ -10,6 +10,8 @@
 **Essentials**
 * [[Basic commands]]
 * [[Setting up a network]]
+* [[Analysis of output data]]
+* [[Visualization]]
 
 **Tutorials**
 * [[Visual DMS simulation]]
