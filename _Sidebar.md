@@ -7,6 +7,10 @@
 * [[Downloading]]
 * [[Data Structures]]
 
+**Essentials**
+* [[Basic commands]]
+* [[Setting up a network]]
+
 **Tutorials**
 * [[Visual DMS simulation]]
 * [[Auditory DMS simulation]]
