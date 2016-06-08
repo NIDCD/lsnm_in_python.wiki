@@ -10,4 +10,4 @@ DESCRIPTION: For the given **\*.ws** file, describing the connecting weights fro
  
 SYNOPSIS: **python sim.py**
 
-DESCRIPTION: Given a description of neural network nodes (i.e., brain regions), connecting weights among nodes, and an experimental trial script, it executes a simulation and generates output files. It can be used to simulate network under different experimental conditions to simulate multi-trial, multi-subject experiments.
+DESCRIPTION: Given a description of neural network nodes (i.e., brain regions), connecting weights among nodes, and an experimental trial script, it executes a simulation and generates output files. It can be used to simulate network under different experimental conditions to simulate multi-trial, multi-subject experiments. It can also be used to embed a given model into a given connectome, by linking the LSNM simulator to The Virtual Brain (TVB) simulator.
