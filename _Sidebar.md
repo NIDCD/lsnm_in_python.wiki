@@ -9,7 +9,7 @@
 
 **Essentials**
 * [[Basic commands]]
-* [[Setting up a network]]
+* [[Setting up network weights]]
 * [[Analysis of output data]]
 * [[Visualization]]
 
