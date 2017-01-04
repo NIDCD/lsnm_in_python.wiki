@@ -38,7 +38,7 @@ NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
 ### 4. Now execute the simulator (but stay in the current directory):
 
-        $ python2.7 ../../../simulation/sim.py
+        $ python2.7 ../../../simulation/sim.py &
 
 A GUI window will be displayed on the screen. 
 
