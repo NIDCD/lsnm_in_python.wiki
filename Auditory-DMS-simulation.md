@@ -52,7 +52,7 @@ Do not select the "Use Hebbian Learning" option for this tutorial.
 
 Do not select "Use TVB Connectome" or "Vary weights to create new subject" at this point. The "Use TVB Connectome" option will embed the given LSNM nodes into a given connectome and run both LSNM and TVB simulators simultaneously. The "Vary weights to create a new subject" will multiply all weights by a given factor (usually a random number between 0.95 and 1.0) to create a new set of weights that will represent a "new" simulated subject (useful for running multi-subject experiments).
 
-Now, press the "Run simulation" button.
+Now, press the "Run simulation" button. You should see a blue bar being updated as the simulation progresses. When the simulation ends, press the "Quit LSNM" button.
 
 ### 5. Plot your output:
 
