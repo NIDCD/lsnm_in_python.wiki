@@ -57,7 +57,7 @@ Now, press the "Run" button.
 
 ### 5. Plot your output:
 
-        $ python2.7 ../../../plot_neural_visual.py &
+        $ python2.7 ../../../visualization/plot_neural_visual.py &
 
 After which you should be able to see the following plot:
 
