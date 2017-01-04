@@ -48,9 +48,11 @@ Please select your model as [auditory_model/model.txt] (https://github.com/NIDCD
 
 Leave the "File containing neural net" field empty. You would use this field (instead of using "Model Description File" and Weights List File") to specify a single file (of type JSON) that contains the description of a model and weights among regions. 
 
+Do not select the "Use Hebbian Learning" option for this tutorial.
+
 Do not select "Use TVB Connectome" or "Vary weights to create new subject" at this point. The "Use TVB Connectome" option will embed the given LSNM nodes into a given connectome and run both LSNM and TVB simulators simultaneously. The "Vary weights to create a new subject" will multiply all weights by a given factor (usually a random number between 0.95 and 1.0) to create a new set of weights that will represent a "new" simulated subject (useful for running multi-subject experiments).
 
-Now, press the "Run" button.
+Now, press the "Run simulation" button.
 
 ### 5. Plot your output:
 
