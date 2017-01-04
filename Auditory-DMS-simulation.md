@@ -42,7 +42,7 @@ NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
 A GUI window will be displayed on the screen. 
 
-[[Images/simulator_GUI.png]]
+[[Images/LSNM_GUI.png]]
 
 Please select your model as [auditory_model/model.txt] (https://github.com/NIDCD/lsnm_in_python/blob/master/auditory_model/model.txt) in the "Model Description File" field, your weights as [auditory_model/subject_original/weightslist.txt] (https://github.com/NIDCD/lsnm_in_python/blob/master/auditory_model/subject_original/weightslist.txt) in the "Weights List File" field, and your script as [auditory_model/script_to_replicate_Husain_2004.py] (https://github.com/NIDCD/lsnm_in_python/blob/master/auditory_model/script_to_replicate_Husain_2004.py) in the "Simulation script File" field.
 
