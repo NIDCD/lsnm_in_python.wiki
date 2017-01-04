@@ -56,7 +56,7 @@ Now, press the "Run simulation" button. You should see a blue bar being updated 
 
 ### 5. Plot your output:
 
-        $ python2.7 ../../../visualization/plot_neural_auditory.py &
+        $ python2.7 ../../../visualization/plot_neural_auditory_topographic.py &
 
 After which you should be able to see the following plot:
 
