@@ -45,7 +45,7 @@ NOTE: If you already have a working copy of LSNM, go directly to **STEP 2**
 
 A GUI window will be displayed on the screen. 
 
-[[Images/simulator_GUI.png]]
+[[Images/LSNM_GUI.png]]
 
 Please select your model as [visual_model/model.txt] (https://github.com/NIDCD/lsnm_in_python/blob/master/visual_model/model.txt) in the "Model Description File" field, your weights as [visual_model/subject_11/weightslist.txt] (https://github.com/NIDCD/lsnm_in_python/blob/master/visual_model/subject_11/weightslist.txt) in the "Weights List File" field, and your script as [visual_model/script_to_replicate_Horwitz_2005_Fig_3.py] (https://github.com/NIDCD/lsnm_in_python/blob/master/visual_model/script_to_replicate_Horwitz_2005_Fig_3.py) in the "Simulation script File" field.
 
