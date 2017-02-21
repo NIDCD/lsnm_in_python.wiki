@@ -70,3 +70,5 @@ Additionally, you need to define a PYTHONPATH in your ".bash_profile" (or equiva
 `export SVN_REVISION`
 
 Finally, please note that you need to have a working installation of spicy and Cython to be able to install tvb.
+
+Final Final note: You will need to copy the connectivity ZIP files (e.g., connectivity_998.zip) manually to tvb_data directory. 
