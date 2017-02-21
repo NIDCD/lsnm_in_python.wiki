@@ -54,8 +54,8 @@ Another thing to note is that if you install a personal python or conda environm
 
 Also, make sure that you have created a file in your directory called ".condarc" that contains:
 
-`envs_dirs:
--  /data/LSNM_TVB_Users/python/envs`
+`envs_dirs:`
+`-  /data/LSNM_TVB_Users/python/envs`
 
 Additionally, you need to define a PYTHONPATH in your ".bash_profile" (or equivalent):
 
