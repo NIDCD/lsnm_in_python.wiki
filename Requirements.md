@@ -49,16 +49,16 @@ Please note that there will be only one resulting ERROR. Something having to do 
 
 Another thing to note is that if you install a personal python or conda environment to run LSNM/TVB simulations, you need to make sure to activate your environment using:
 
-module load Anaconda
-source activate /data/LSNM_TVB_Users/python/envs/python2.7.9
+`module load Anaconda`
+`source activate /data/LSNM_TVB_Users/python/envs/python2.7.9`
 
 Also, make sure that you have created a file in your directory called ".condarc" that contains:
 
-envs_dirs:
--  /data/LSNM_TVB_Users/python/envs
+`envs_dirs:
+-  /data/LSNM_TVB_Users/python/envs`
 
 Additionally, you need to define a PYTHONPATH in your ".bash_profile" (or equivalent):
 
-PYTHONPATH=/data/LSNM_TVB_Users/python/envs/python2.7.9/lib/python2.7/site-packages
+`PYTHONPATH=/data/LSNM_TVB_Users/python/envs/python2.7.9/lib/python2.7/site-packages`
 
 Finally, please note that you need to have a working installation of spicy and Cython to be able to install tvb.
