@@ -63,4 +63,10 @@ Additionally, you need to define a PYTHONPATH in your ".bash_profile" (or equiva
 
 `PYTHONPATH=/data/LSNM_TVB_Users/python/envs/python2.7.9/lib/python2.7/site-packages`
 
+'export PYTHONPATH'
+
+'SVN_REVISION=7900'
+
+'export SVN_REVISION'
+
 Finally, please note that you need to have a working installation of spicy and Cython to be able to install tvb.
