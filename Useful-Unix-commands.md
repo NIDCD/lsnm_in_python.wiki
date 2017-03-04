@@ -28,3 +28,11 @@ the script 'netgen.py' on all files in current directory with extension 'ws':
     $ for file in *.ws; do
     $     python netgen.py $file
     $ done
+
+How to execute jobs in a remote server and log out without killing those jobs: First, log in to the remote server using 'ssh' (see above), then execute the command 'screen' to open a virtual scree, then execute your command using 'nohup':
+
+    $ nohup python python_script.py &
+
+Now, disconnect from you screen typing \<Ctrl\>\<a\>\<d\>, which will disconnect you from the virtual screen. You can log out and when later you can come back to the same virtual screen to check on your job(s) by typing:
+
+    $ screen -RD
