@@ -41,3 +41,7 @@ to open a virtual screen. Then execute your desired script(s) using 'nohup':
 Now you can disconnect from you screen typing \<Ctrl\>\<a\>\<d\>, which will disconnect you from the virtual screen. You can log out and later come back to the same virtual screen to check on your job(s) by logging in with 'ssh' and then typing:
 
     $ screen -d -R <screen-name>
+
+Do not forget to close your screen after you are finished with the jobs and data has been saved, by typing:
+
+    $ exit
