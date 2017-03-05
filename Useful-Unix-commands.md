@@ -32,7 +32,7 @@ the script 'netgen.py' on all files in current directory with extension 'ws':
 ## How to execute jobs in a remote server and log out without terminating those jobs.
 First, log in to the remote server using 'ssh' (see above), then execute the command:
 
-    $ screen 
+    $ screen -S <screen-name>
 
 to open a virtual screen. Then execute your desired script(s) using 'nohup':
 
@@ -40,4 +40,4 @@ to open a virtual screen. Then execute your desired script(s) using 'nohup':
 
 Now you can disconnect from you screen typing \<Ctrl\>\<a\>\<d\>, which will disconnect you from the virtual screen. You can log out and later come back to the same virtual screen to check on your job(s) by logging in with 'ssh' and then typing:
 
-    $ screen -RD
+    $ screen -d -R <screen-name>
