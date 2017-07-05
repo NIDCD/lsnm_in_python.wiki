@@ -10,7 +10,7 @@ Each entry in the **modules** dictionary depicted above, the **module descriptio
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Number of columns | Number of rows | Activation rule | equation parameters (threshold, Delta, delta, K, N) | content of units |
 
-The **content of units** (index 8 in the table above) is a python list containing the neural activity of the given unit at the current timestep, the sum of all inputs to the given unit, the sum of the inhibitory inputs to the given unit, the sum of the excitatory inputs to the given unit, and the outgoing connections (itself a python list) to other units in the network:
+The **content of units** (index 8 in the table above) is a python list (usually a list of lists representing a matrix of nun elements). Each one of the elements of the **content of units** list contains another list with the following elements: the neural activity of the given unit at the current timestep, the sum of all inputs to the given unit, the sum of the inhibitory inputs to the given unit, the sum of the excitatory inputs to the given unit, and the outgoing connections (itself a python list) to other units in the network:
 
 | index 0 | index 1 | index 2 | index 3 | index 4 |
 | ------- | ------- | ------- | --------| ------- |
