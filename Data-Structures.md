@@ -14,7 +14,7 @@ The **content of units** (index 8 in the table above) is a python list containin
 
 | index 0 | index 1 | index 2 | index 3 | index 4 |
 | ------- | ------- | ------- | --------| ------- |
-| Neural activity | Sum of all inputs | Sum of inhibitory inputs | Sum of excitatory inputs | Outgoing connections |
+| Neural activity | Sum of all inputs | Sum of excitatory inputs | Sum of inhibitory inputs | Outgoing connections |
 
 The **outgoing connections** (index 4 in the table above) for each given unit of a module is a python list containing 4-item lists with the following information: name of destination module (a string), column and row coordinates of destination unit within the destination module, and the value of the connection weight (see table below).
 
