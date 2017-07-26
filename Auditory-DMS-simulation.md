@@ -61,3 +61,16 @@ Now, press the "Run simulation" button. You should see a blue bar being updated 
 After which you should be able to see the following plot:
 
 [[Images/auditory_DMS_neural_activity.png]]
+
+### 6. Convert neural output to integrated synaptic activity (ISA):
+
+        $ python2.7 ../../analysis/compute_syn_auditory.py &
+
+### 7. Convert ISA to fMRI BOLD timeseries (1.5T):
+
+        $ python2.7 ../../analysis/compute_BOLD_balloon_model_auditory.py &
+
+### 8. Compute Percent Signal Change:
+
+        $ python2.7 ../../analysis/compute_PSC_auditory.py &
+
