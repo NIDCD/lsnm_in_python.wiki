@@ -74,3 +74,7 @@ After which you should be able to see the following plot:
 
         $ python2.7 ../../analysis/compute_PSC_auditory.py &
 
+### 9. Compute MEG source activity:
+
+        $ python2.7 ../../analysis/compute_MEG_auditory.py &
+
