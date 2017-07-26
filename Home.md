@@ -13,4 +13,4 @@ In addition to the code described above, there were other branches of the code m
 * the simulation of perceptual grouping around 2002 (see [Husain et al, 2005](http://www.ncbi.nlm.nih.gov/pubmed/16197683)), 
 * the simulations of long-duration auditory stimuli around 2003 (see [Ulloa et al, 2008](http://www.ncbi.nlm.nih.gov/pubmed/19132798)), source code available at <https://github.com/NIDCD/lsnm_auditory_sequences>), 
 * the simulation of a decision-making module around 2004 (see [Wen et al, 2008](http://www.ncbi.nlm.nih.gov/pubmed/18496711), source code available at <https://github.com/NIDCD/lsnm_decision_making>), and
-* the simulation of multiple-item short-term memory (see [Liu, Ulloa, and Horwitz, in press] (http://dx.doi.org/10.1162/jocn_a_01163), source code will be available soon at <https://github.com/NIDCD/lsnm-multiple-item-stm>)
+* the simulation of multiple-item short-term memory (see [Liu, Ulloa, and Horwitz, in press](http://dx.doi.org/10.1162/jocn_a_01163), source code will be available soon at <https://github.com/NIDCD/lsnm-multiple-item-stm>)
