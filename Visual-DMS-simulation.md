@@ -62,3 +62,27 @@ Now, press the "Run" button.
 After which you should be able to see the following plot:
 
 [[Images/visual_DMS_neural_activity.png]]
+
+### 6. Convert neural output to integrated synaptic activity (ISA):
+
+        $ python2.7 ../../analysis/compute_syn_visual.py &
+
+### 7. Convert ISA to fMRI BOLD timeseries (1.5T):
+
+        $ python2.7 ../../analysis/compute_BOLD_balloon_model.py &
+
+### 8. Compute functional connectivity using BOLD time series:
+
+        $ python2.7 ../../analysis/func_conn_across_subjs_visual.py &
+
+### 9. Convert neural output to ISA using 998 ROIs (intrinsic "non-task-related" neural activity):
+
+        $ python2.7 ../../analysis/compute_syn_visual_998_regions.py &
+
+### 10. Convert intrinsic ISA to intrinsic fMRI BOLD timeseries in 998 ROIs (3T):
+
+        $ python2.7 ../../analysis/compute_BOLD_balloon_3T_0.25Hz.py &
+
+### 11. Generate intrinsic functional connectivity (FC) matrices of three conditions (passive fixation, passive viewing, and Delayed match-to-sample task) along with graph theoretical metrics; display and save results:
+
+        $ python2.7 ../../analysis/compare_PF_PV_DMS.py
